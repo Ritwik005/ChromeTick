@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ChromeTick",
+  "version": "1.0",
+  "description": "Helps reduce screen time",
+  "permissions": ["windows", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
